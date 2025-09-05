@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>online store</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<style>
+		 body {
+            font-family: 'arial', sans-serif;
+            background-color: #23231b;
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+        }
+
+        .header-bg {
+            background-image: linear-gradient(to left, rgba(129, 15, 169, 1) 0%, rgba(223, 58, 201) 55%, rgba(67, 191, 228) 96%);
+        }
+
+        .container-custom {
+            margin-top: 50px;
+            max-width: 800px;
+            background-color: #ffffee;
+            box-shadow:
+                0 0 3px #fff,
+                0 0 6px #fff,
+                0 0 9px #00aaff,
+                0 0 12px #00aaff,
+                0 0 15px #00aaff;
+            border-radius: 10px;
+            padding: 30px;
+        }
+        
+        .custom-label {
+            background-color: white;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 10px 15px 10px 10px;
+            cursor: pointer;
+            user-select: none;
+            border-radius: 10px;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            color: black;
+        }
+
+        .custom-input {
+            display: none;
+        }
+
+        .action {
+            position: relative;
+            overflow: hidden;
+            display: grid;
+        }
+
+        .action span {
+            grid-column-start: 1;
+            grid-column-end: 1;
+            grid-row-start: 1;
+            grid-row-end: 1;
+            transition: all .5s;
+        }
+
+        .action span.option-1 {
+            transform: translate(0px, 0%);
+            opacity: 1;
+        }
+
+        .custom-input:checked+.custom-label .action span.option-1 {
+            transform: translate(0px, -100%);
+            opacity: 0;
+        }
+
+        .action span.option-2 {
+            transform: translate(0px, 100%);
+            opacity: 0;
+        }
+
+        .custom-input:checked+.custom-label .action span.option-2 {
+            transform: translate(0px, 0%);
+            opacity: 1;
+        }
+
+footer{
+	background-image: linear-gradient(to left,rgba(129,15,169,1) 0%, rgba(223, 58, 201) 55%, rgba(67, 191, 228) 96%);
+	color: white;
+	text-align: center;
+	padding: 10px 0;
+}
+	</style>
+</head>
+<body>
+    <header class="header-bg py-3">
+        <div class="container-fluid d-flex justify-content-between align-items-center text-white position-relative">
+            <h1 class="h3 mb-0">Our Online Store</h1>
+            <nav class="d-flex align-items-center">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="home.html">Bill</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="best-sellers.html">Product</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="sale.html">Invoice</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="about.html">About us</a></li>
+                </ul>
+				<div class="cart-icon"></div>
+			</nav>
+		</div>
+	</header>
+	<h1>  </h1>
+	<h1 class="text-light text-center"> this is our online store </h1>
+    <h6 class="text-light text-center"> powered by rightshift solution</h6>
+
+    <div class="text-light">
+        <h1>Let's talk about</h1>
+<p><h1>RightShift Solutions</h1>
+RightShift Solutions , established in 2023, is one of the fastest-growing and most innovative IT Services & Enterprise IT companies. We specialize in consulting, development, and maintenance, spanning Information Technology, Software Development, System Integration, and Custom Application Development through dedicated offshore, onsite, and specialized delivery teams. Driven by domain expertise, commitment, and a focus on client satisfaction, RightShift Solutions boasts a diverse portfolio, serving a global clientele with a highly skilled technical and functional team. Our expertise continues to expand, empowering businesses worldwide with cutting-edge solutions and exceptional service.
+
+RightShift Solutions has more than 100+ satisfied customers with diversified technologies in Short Span of Time.</p>
+
+Our MissionOur Mission
+Our VisionOur Vision
+Our Philosophy
+Our Philosophy
+Our StrategyOur Strategy
+<p>With an in-house team of over 15 skilled professionals specializing in the most demanding technology domains, RightShift Solutions is dedicated to exceeding customer expectations with unwavering commitment. We collaborate with associate partner companies that provide additional resources as needed, maintaining a bench strength of 5 associates to ensure rapid scalability when required. Our internal processes and methodologies are meticulously aligned to meet client-specific requirements, delivering tailored solutions with precision.</p>
+
+<p>At RightShift Solutions , we prioritize a customer-first approach and adhere strictly to a comprehensive Quality Policy at our Offshore Development Centre (ODC). Acting as a seamless extension of our development environment, the ODC reduces the total cost of ownership by efficiently managing significant aspects of development and maintenance. Our carefully selected tools and streamlined processes ensure every project progresses smoothly toward a successful launch.</p>
+
+<p>By employing iterative development, continuous testing, and a strong customer feedback loop, we guarantee timely delivery, recognizing that rapid time-to-market is the key to success in today's fast-paced world.</p>
+
+<h1>Our Mission</h1>
+<p>At RightShift Solutions , our mission is to empower businesses globally with innovative, reliable, and scalable IT solutions that drive digital transformation and enhance operational efficiency. We aim to bridge the gap between technology and business success through a customer-centric approach, continuous learning, and the use of cutting-edge technologies. By fostering a culture of excellence and collaboration, we strive to provide tailored solutions in Web Development, Mobile Applications, Digital Marketing, AI Solutions, CRM, and IT Consultancy. Our commitment to quality, integrity, and innovation ensures that we exceed our clients’ expectations, delivering solutions that are both impactful and future-ready.</p>
+
+<h1>Our Vision</h1>
+<p>Our vision at RightShift Solutions is to become a global leader in IT solutions, renowned for our expertise in Web Development, App Development, AI Integration, Digital Marketing, and Professional Training. We aspire to be the most trusted and innovative partner for businesses worldwide, providing services that empower them to excel in an ever-evolving digital landscape. We envision a future where technology serves as the cornerstone of business growth, efficiency, and sustainability. Through strategic partnerships, cutting-edge solutions, and a commitment to continuous improvement, we aim to shape a more connected, intelligent, and efficient world.</p>
+
+<h1>Our Strategy</h1>
+<p>Our strategy revolves around innovation, customer-centricity, and technological excellence. We leverage modern frameworks and tools such as React, Flutter, Python, AI-driven solutions, and Cloud Computing to deliver customized solutions that address our clients' unique challenges. By maintaining a bench strength of experts and collaborating with partner companies, we ensure flexibility and rapid scalability. Our Offshore Development Centre (ODC) is designed to enhance efficiency and reduce costs, offering high-quality development and maintenance services. Through a blend of agile methodologies, iterative development, continuous testing, and client feedback loops, we ensure timely delivery and superior performance. Our strategy is rooted in nurturing long-term partnerships and evolving with industry advancements to stay ahead of the curve.</p>
+
+<h1>Our Philosophy</h1>
+<p>At RightShift Solutions , our philosophy is grounded in the belief that technology is a powerful enabler of progress and innovation. We are driven by a commitment to excellence, integrity, and client satisfaction. We approach every project with dedication, transparency, and a passion for delivering the best possible outcome. Collaboration and adaptability are at the heart of our work culture, where learning is continuous, and improvement is constant. We believe that timely delivery, quality assurance, and customer-centric solutions are the pillars of lasting success. As a company, we value creativity, respect for diverse perspectives, and a relentless pursuit of innovation. Our philosophy is to empower businesses to reach their full potential through reliable, cutting-edge IT solutions.</p>
+    </div>
+
+	<footer>2024 our online store</footer>
+</body>
+</html>

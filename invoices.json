@@ -1,0 +1,425 @@
+[
+  {
+    "id": 1,
+    "invoiceNumber": "INV-0001",
+    "date": "2025-08-26T07:45:36.933Z",
+    "customerName": "frv",
+    "phone": "5616874964",
+    "email": "anshusaini8587@gmali.com",
+    "address": "hbsdiuh  \n9798dnk\n",
+    "items": [],
+    "total": 0
+  },
+  {
+    "id": 2,
+    "invoiceNumber": "INV-0002",
+    "date": "2025-08-26T07:49:32.616Z",
+    "customerName": "frv",
+    "phone": "9929507357",
+    "email": "anshusaini8587@gmail.com",
+    "address": "ervzerrfgvsdrfgv",
+    "items": [
+      {
+        "name": "feeeeeeeeeeeer",
+        "qty": 2,
+        "price": 500,
+        "gst": "IGST"
+      }
+    ],
+    "total": 1000
+  },
+  {
+    "id": 3,
+    "invoiceNumber": "INV-0003",
+    "date": "2025-08-26T07:53:19.983Z",
+    "customerName": "frv",
+    "phone": "8708227619",
+    "email": "anshusaini8587@gmali.com",
+    "address": "ertgethrtsdhr",
+    "items": [
+      {
+        "name": "feeeeeeeeeeeer",
+        "qty": 5,
+        "price": 500,
+        "gst": "IGST"
+      }
+    ],
+    "total": 2500
+  },
+  {
+    "id": 4,
+    "invoiceNumber": "INV-0004",
+    "date": "2025-08-26T08:20:34.982Z",
+    "customerName": "frv",
+    "phone": "9929507357",
+    "email": "anshusaini8587@gmail.com",
+    "address": "fxhtrgxnhthbtf",
+    "items": [
+      {
+        "name": "feeeeeeeeeeeer",
+        "qty": 8,
+        "price": 200,
+        "gst": "Default"
+      }
+    ],
+    "total": 1600
+  },
+  {
+    "id": 5,
+    "invoiceNumber": "INV-0005",
+    "date": "2025-08-26T08:55:33.297Z",
+    "customerName": "frv",
+    "phone": "9929507357",
+    "email": "anshusaini8587@gmail.com",
+    "address": "ygurfuyjhvhjgfu",
+    "items": [
+      {
+        "name": "feeeeeeeeeeeer",
+        "qty": 1,
+        "price": 500,
+        "gst": "CGST"
+      }
+    ],
+    "total": 500
+  },
+  {
+    "id": 6,
+    "invoiceNumber": "INV-0006",
+    "date": "2025-08-26T09:14:22.788Z",
+    "customerName": "clint 1",
+    "phone": "9929507357",
+    "email": "anshusaini8587@gmail.com",
+    "address": "asdafsdds",
+    "items": [
+      {
+        "name": "feeeeeeeeeeeer",
+        "qty": 1,
+        "price": 500,
+        "gst": "SGST"
+      }
+    ],
+    "total": 500
+  },
+  {
+    "id": 7,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-02",
+    "dueDate": "2025-08-30",
+    "customerName": "clint 1",
+    "customerAddress": "jbsxugzuhb",
+    "customerPhone": "5198658491",
+    "customerEmail": "trfdhyhrdth@hj.skfj",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "anhoa",
+        "hsn": "",
+        "qty": 2,
+        "price": 214
+      }
+    ],
+    "subtotal": 428,
+    "gstAmount": 77.03999999999999,
+    "total": 505.03999999999996,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-26T16:42:32.460Z"
+  },
+  {
+    "id": 8,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-06",
+    "dueDate": "2025-08-07",
+    "customerName": "frv",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "sjifuh",
+        "hsn": "jbfkjjn",
+        "qty": 1,
+        "price": 52449.01
+      }
+    ],
+    "subtotal": 52449.01,
+    "gstAmount": 9440.8218,
+    "total": 61889.8318,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-26T18:00:28.656Z"
+  },
+  {
+    "id": 9,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-15",
+    "dueDate": "2025-07-31",
+    "customerName": "clint 1",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "b j",
+        "hsn": "001",
+        "qty": 3,
+        "price": 2548
+      }
+    ],
+    "subtotal": 7644,
+    "gstAmount": 1375.9199999999998,
+    "total": 9019.92,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-26T18:09:29.114Z"
+  },
+  {
+    "id": 10,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-23",
+    "dueDate": "2025-08-14",
+    "customerName": "frv",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "155",
+        "hsn": "001",
+        "qty": 1,
+        "price": 2005.01
+      }
+    ],
+    "subtotal": 2005.01,
+    "gstAmount": 360.9018,
+    "total": 2365.9118,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-26T18:16:29.713Z"
+  },
+  {
+    "id": 11,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-09",
+    "dueDate": "2025-08-29",
+    "customerName": "clint 1",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "d",
+        "hsn": "002",
+        "qty": 1,
+        "price": 100
+      }
+    ],
+    "subtotal": 100,
+    "gstAmount": 18,
+    "total": 118,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-27T03:54:07.388Z"
+  },
+  {
+    "id": 12,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-14",
+    "dueDate": "2025-08-13",
+    "customerName": "frv",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "d",
+        "hsn": "",
+        "qty": 1,
+        "price": 100
+      }
+    ],
+    "subtotal": 100,
+    "gstAmount": 18,
+    "total": 118,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-27T05:20:04.675Z"
+  },
+  {
+    "id": 13,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-01",
+    "dueDate": "2025-08-08",
+    "customerName": "fin",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 28,
+    "items": [
+      {
+        "name": "d",
+        "hsn": "001",
+        "qty": 3,
+        "price": 100
+      },
+      {
+        "name": "feeeeeeeeeeeer",
+        "hsn": "002",
+        "qty": 4,
+        "price": 500.01
+      }
+    ],
+    "subtotal": 2300.04,
+    "gstAmount": 644.0112,
+    "total": 2944.0512,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-29T04:41:20.061Z"
+  },
+  {
+    "id": 14,
+    "invoiceNumber": "INV/2025/001",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-06",
+    "dueDate": "2025-08-08",
+    "customerName": "clint 1",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 5,
+    "items": [
+      {
+        "name": "a",
+        "hsn": "",
+        "qty": 3,
+        "price": 1000
+      }
+    ],
+    "subtotal": 3000,
+    "gstAmount": 150,
+    "total": 3150,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-29T07:01:37.808Z"
+  },
+  {
+    "id": 15,
+    "invoiceNumber": "INV/2025/0015",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-06",
+    "dueDate": "2025-08-22",
+    "customerName": "clint 1",
+    "customerAddress": "rthrfhygdhyd",
+    "customerPhone": "6584628455",
+    "customerEmail": "rthrfhygdhyd@jbyufu.joihu",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "b",
+        "hsn": "",
+        "qty": 2,
+        "price": 100
+      },
+      {
+        "name": "a",
+        "hsn": "",
+        "qty": 3,
+        "price": 200.01
+      }
+    ],
+    "subtotal": 800.03,
+    "gstAmount": 144.00539999999998,
+    "total": 944.0354,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-08-29T10:02:42.565Z"
+  },
+  {
+    "id": 16,
+    "invoiceNumber": "INV/2025/0016",
+    "referenceNo": "REF/2025/002",
+    "issueDate": "2025-08-31",
+    "dueDate": "2025-09-05",
+    "customerName": "sunil",
+    "customerAddress": "jwjo",
+    "customerPhone": "5879854575",
+    "customerEmail": "ceoeo@gmail.com",
+    "gstType": "CGST+SGST",
+    "gstRate": 18,
+    "items": [
+      {
+        "name": "a",
+        "hsn": "",
+        "qty": 2,
+        "price": 200
+      }
+    ],
+    "subtotal": 400,
+    "gstAmount": 72,
+    "total": 472,
+    "billFrom": {
+      "name": "ABC Traders Pvt. Ltd.",
+      "address": "123 Business Lane, Jaipur, India",
+      "phone": "+91-9876543210",
+      "email": "info@abctraders.com"
+    },
+    "createdAt": "2025-09-05T04:36:42.386Z"
+  }
+]
